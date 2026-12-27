@@ -18,13 +18,22 @@ PurpuleIDE es un mini editor de bloques: eliges bloques de la paleta, los apilas
 
 ## Características
 
-- Paleta de bloques por categoría: **control**, **looks**, **movement**
-- Bloques de movimiento: `move () steps`, `rotate ↻ / ↺ 15`, `jump`, `go to x: y:`, `set x to`, `set y to`
+- Paleta de bloques por categoría: **control**, **looks**, **movement**, **pen**
+- Bloques de movimiento: `move () steps`, `rotate ↻ / ↺ ()`, `jump`, `go to x: y:`, `set x to`, `set y to`
+- Bloques de lápiz: `pen up`, `pen down`, `stamp`, `clear`
+- `move () steps` y `rotate ↻ / ↺` son editables (puedes cambiar los números)
+- Carga rápida de proyectos
 - Botón `delete last block` para borrar el último bloque
 - **Exportar / Importar** programas como texto (al importar se valida cada bloque y te dice cuál no es oficial)
 - Un solo archivo: abre `index.html` y listo
 
 ## Cómo usarlo
+
+**En línea (GitHub Pages)**
+
+1. Ve a **Settings → Pages**
+2. Source: *Deploy from a branch* → `main` / `(root)`
+3. Abre `https://X-Center-Officia.github.io/PurpuleIDE/`
 
 **En local**
 
@@ -59,14 +68,24 @@ PurpuleIDE/
 
 ## Historial de versiones
 
-| Versión | Notas |
-|---------|-------|
-| 1.0 | Primera versión |
-| 1.1 | Se agregaron `go to x,y`, `set x to` y `set y to`. Se arregló que importar no aceptaba `rotate 15 right` |
+**V1.0**
+- Primera versión
+
+**V1.1**
+- Se agregaron los bloques `go to x, y`, `set x to` y `set y to`
+- Se arregló que importar no aceptaba `rotate 15 right`
+
+**V1.2**
+- Se arregló que al cancelar la importación se borraba todo tu código
+- Se agregó la categoría **pen** con los bloques `pen up`, `pen down`, `stamp` y `clear`
+
+**V1.3**
+- Los proyectos cargan más rápido
+- ¡`move 10 steps`, `rotate left` y `rotate right` ahora son editables!
 
 ## Créditos
 
-Hecho con [PenguinMod](https://penguinmod.com/) y PenguinMod Packager (basado en [Scratch](https://scratch.mit.edu/)).
+Hecho por [X-Center-Officia](https://github.com/X-Center-Officia) (smallpig582 en PenguinMod). Hecho con [PenguinMod](https://penguinmod.com/) y PenguinMod Packager (basado en [Scratch](https://scratch.mit.edu/)).
 
 ## Licencia
 
