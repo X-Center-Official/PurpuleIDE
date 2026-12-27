@@ -26,16 +26,10 @@ PurpuleIDE es un mini editor de bloques: eliges bloques de la paleta, los apilas
 
 ## Cómo usarlo
 
-**En línea (GitHub Pages)**
-
-1. Ve a **Settings → Pages**
-2. Source: *Deploy from a branch* → `main` / `(root)`
-3. Abre `https://<tu-usuario>.github.io/PurpuleIDE/`
-
 **En local**
 
 ```bash
-git clone https://github.com/<tu-usuario>/PurpuleIDE.git
+git clone https://github.com/X-Center-Officia/PurpuleIDE.git
 cd PurpuleIDE
 # abre index.html en tu navegador, o:
 python3 -m http.server 8000   # y visita http://localhost:8000
