@@ -18,13 +18,22 @@ PurpuleIDE is a mini block editor: pick blocks from the palette, stack them unde
 
 ## Features
 
-- Block palette organized by category: **control**, **looks**, **movement**
-- Movement blocks: `move () steps`, `rotate ↻ / ↺ 15`, `jump`, `go to x: y:`, `set x to`, `set y to`
+- Block palette organized by category: **control**, **looks**, **movement**, **pen**
+- Movement blocks: `move () steps`, `rotate ↻ / ↺ ()`, `jump`, `go to x: y:`, `set x to`, `set y to`
+- Pen blocks: `pen up`, `pen down`, `stamp`, `clear`
+- `move () steps` and `rotate ↻ / ↺` are editable (you can change the numbers)
+- Fast project loading
 - `delete last block` button to undo the last block
 - **Export / Import** your programs as text (import validates every block and tells you which one is not official)
 - Single-file build: just open `index.html`
 
 ## Run it
+
+**Online (GitHub Pages)**
+
+1. Go to **Settings → Pages**
+2. Source: *Deploy from a branch* → `main` / `(root)`
+3. Open `https://X-Center-Officia.github.io/PurpuleIDE/`
 
 **Locally**
 
@@ -59,14 +68,24 @@ PurpuleIDE/
 
 ## Changelog
 
-| Version | Notes |
-|---------|-------|
-| 1.0 | First release |
-| 1.1 | Added `go to x,y`, `set x to` and `set y to`. Fixed import not accepting `rotate 15 right` |
+**V1.0**
+- First release
+
+**V1.1**
+- Added blocks `go to x, y`, `set x to` and `set y to`
+- Fixed bug where import did not accept `rotate 15 right`
+
+**V1.2**
+- Fixed bug where cancelling the import deleted all your code
+- Added the **pen** category with blocks `pen up`, `pen down`, `stamp` and `clear`
+
+**V1.3**
+- Projects load faster
+- `move 10 steps`, `rotate left` and `rotate right` are now editable!
 
 ## Credits
 
-Built with [PenguinMod](https://penguinmod.com/) and the PenguinMod Packager (based on [Scratch](https://scratch.mit.edu/)).
+Made by [X-Center-Officia](https://github.com/X-Center-Officia) (smallpig582 on PenguinMod). Built with [PenguinMod](https://penguinmod.com/) and the PenguinMod Packager (based on [Scratch](https://scratch.mit.edu/)).
 
 ## License
 
