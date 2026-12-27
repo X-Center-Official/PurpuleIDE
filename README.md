@@ -26,16 +26,10 @@ PurpuleIDE is a mini block editor: pick blocks from the palette, stack them unde
 
 ## Run it
 
-**Online (GitHub Pages)**
-
-1. Go to **Settings → Pages**
-2. Source: *Deploy from a branch* → `main` / `(root)`
-3. Open `https://<your-username>.github.io/PurpuleIDE/`
-
 **Locally**
 
 ```bash
-git clone https://github.com/<your-username>/PurpuleIDE.git
+git clone https://github.com/X-Center-Officia/PurpuleIDE.git
 cd PurpuleIDE
 # just open index.html in your browser, or:
 python3 -m http.server 8000   # then visit http://localhost:8000
